@@ -1,0 +1,13 @@
+{
+  "name": "atlas-briefing",
+  "version": "1.0.0",
+  "description": "Morning briefing system for Xavier - generates daily reports across all domains",
+  "main": "src/briefing.js",
+  "scripts": {
+    "briefing": "node src/briefing.js",
+    "test": "node src/briefing.js --dry-run"
+  },
+  "author": "Atlas",
+  "license": "MIT",
+  "dependencies": {}
+}
