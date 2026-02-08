@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dentist-2026-02-10",
+    "name": "Dentist Appointment Request",
+    "description": "WhatsApp Dra. Wanda Ortiz for urgent appointment",
+    "triggerDate": "2026-02-10",
+    "triggerTime": "08:30",
+    "timezone": "America/Los_Angeles",
+    "action": {
+      "type": "whatsapp",
+      "to": "+17872741741",
+      "message": "Buenos días, soy Xavier Vera. Necesito una cita urgente lo antes posible — me duelen mucho las muelas. ¿Tienen disponibilidad hoy o mañana? Gracias.",
+      "language": "es"
+    },
+    "followUp": {
+      "enabled": true,
+      "intervalHours": 2,
+      "maxAttempts": 4,
+      "escalate": true,
+      "notifyOnComplete": [
+        "+12179049442"
+      ]
+    },
+    "onSuccess": {
+      "createCalendarEvent": true,
+      "inviteEmail": "xfverav@gmail.com",
+      "notify": [
+        "xavier",
+        "chavi"
+      ]
+    },
+    "status": "pending",
+    "attempts": 0,
+    "createdAt": "2026-02-07T18:44:00-08:00"
+  }
+]
